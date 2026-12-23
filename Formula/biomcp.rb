@@ -1,15 +1,15 @@
 class Biomcp < Formula
   desc "BioMCP CLI and MCP server"
   homepage "https://biomcp.org"
-  version "1.0.0"
+  version "1.0.1"
   on_macos do
     on_arm do
-      url "https://github.com/genomoncology/biomcp/releases/download/v1.0.0/biomcp-darwin-arm64.tar.gz"
-      sha256 "20cded1c104c7b052c77ab8adfffa11c284b6608cde7c08dd6e18c624e87513b"
+      url "https://github.com/genomoncology/biomcp/releases/download/v1.0.1/biomcp-darwin-arm64.tar.gz"
+      sha256 "3ea89872545499dbcbb3aaf7ffd40100acfeff856b0b15310e565b3294aa03e9"
     end
     on_intel do
-      url "https://github.com/genomoncology/biomcp/releases/download/v1.0.0/biomcp-darwin-x86_64.tar.gz"
-      sha256 "9c8ae2b33a9df916849f910383491923b5d13e7412798758ad57e2e2e62dc726"
+      url "https://github.com/genomoncology/biomcp/releases/download/v1.0.1/biomcp-darwin-x86_64.tar.gz"
+      sha256 "06529069285898996a28ad5f5bf22ff4a7b7be65aee830a8792cde503ad36368"
     end
   end
   def install
